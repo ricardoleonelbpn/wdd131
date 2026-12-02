@@ -1,45 +1,41 @@
-
-const produtos = [
+const cursos = [
     {
-        id: "fc-1888",
-        nome: "capacitor de fluxo",
-        classificacaomedia: 4.5
+        id: "html",
+        nome: "HTML",
+        classificacaomedia: 0
     },
     {
-        id: "fc-2050",
-        nome: "fios elétricos",
-        classificacaomedia: 4.7
+        id: "css",
+        nome: "CSS",
+        classificacaomedia: 0
     },
     {
-        id: "fs-1987",
-        nome: "circuitos de tempo",
-        classificacaomedia: 3.5
-    },
-    {
-        id: "ac-2000",
-        nome: "reator de baixa tensão",
-        classificacaomedia: 3.9
-    },
-    {
-        id: "jj-1969",
-        nome: "equalizador de distorção",
-        classificacaomedia: 5.0
+        id: "javascript",
+        nome: "JavaScript",
+        classificacaomedia: 0
     }
 ];
 
-// Seleciona o campo de produtos
-const campoProduto = document.querySelector("#produto");
+// Seleciona o campo de cursos
+const campoCurso = document.querySelector("#curso");
 
 // Cria as opções dinamicamente
-produtos.forEach((produto) => {
+cursos.forEach((curso) => {
     const opcao = document.createElement("option");
 
-    opcao.value = produto.id;
-    opcao.textContent = produto.nome;
+    opcao.value = curso.id;
+    opcao.textContent = curso.nome;
 
-    campoProduto.appendChild(opcao);
+    campoCurso.appendChild(opcao);
 });
 
-// Exibe o ano atual no rodapé
-document.querySelector("#ano").textContent = new Date().getFullYear();
+// Exibir o ano atual
+const anoAtual = new Date().getFullYear();
 
+document.getElementById("anoatual").textContent = anoAtual;
+
+// Exibir a última modificação do documento
+const ultimaModificacao = document.lastModified;
+
+document.getElementById("ultimaModificacao").textContent =
+    `Última modificação: ${ultimaModificacao}`;

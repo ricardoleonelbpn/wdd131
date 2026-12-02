@@ -32,7 +32,8 @@ header h1 {
 }
 
 main {
-    max-width: 600px;
+    width: 90%;
+    max-width: 1000px;
     margin: 30px auto;
     padding: 20px;
 }
@@ -43,7 +44,6 @@ form {
     border-radius: 10px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
 }
-
 label,
 legend {
     font-weight: 700;
@@ -159,21 +159,10 @@ footer p {
     margin: 5px;
 }
 
-@media screen and (min-width: 768px) {
-    main {
-        padding: 30px;
-    }
-
-    form {
-        padding: 35px;
-    }
-
-    header h1 {
-        font-size: 2rem;
-    }
-}
-
 .confirmacao {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
     background-color: var(--cor-branca);
     padding: 30px;
     border-radius: 10px;
@@ -194,3 +183,4 @@ footer p {
 .confirmacao a:hover {
     background-color: var(--cor-escura);
 }
+
