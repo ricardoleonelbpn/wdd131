@@ -1,0 +1,84 @@
+
+/* Configurações gerais */
+
+:root {
+    --cor-principal: #024674;
+    --cor-secundaria: #013352;
+    --cor-fundo: #F3F6F8;
+    --cor-texto: #222222;
+    --cor-branca: #FFFFFF;
+
+    --fonte-principal: "Roboto", sans-serif;
+    --fonte-titulo: "Playfair Display", serif;
+}
+
+/* Reset CSS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--fonte-principal);
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+/* Cabeçalho */
+
+header {
+    background-color: var(--cor-principal);
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logotipo */
+
+.logo {
+    color: var(--cor-branca);
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #F5B942;
+}
+
+/* Botão do menu */
+
+#menu-button {
+    display: none;
+}
+
+/* Navegação */
+
+.navigation {
+    display: flex;
+    gap: 25px;
+}
+
+.navigation a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.navigation a:hover {
+    color: #F5B942;
+}
+
+.container p {
+    color: var(--cor-branca);
+}
