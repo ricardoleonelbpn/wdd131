@@ -82,3 +82,163 @@ header {
 .container p {
     color: var(--cor-branca);
 }
+
+
+/* Seção principal - Hero */
+
+.hero {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 20px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 40px;
+}
+
+/* Conteúdo textual */
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.hero-subtitle {
+    color: var(--cor-principal);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-secundaria);
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    color: var(--cor-texto);
+    font-size: 1.1rem;
+    line-height: 1.7;
+    margin-bottom: 30px;
+    max-width: 500px;
+}
+
+/* Botão principal */
+
+.hero-button {
+    display: inline-block;
+    background-color: var(--cor-principal);
+    color: var(--cor-branca);
+
+    padding: 15px 28px;
+    border-radius: 8px;
+
+    font-weight: 700;
+    text-decoration: none;
+
+    transition: background-color 0.3s ease;
+}
+
+.hero-button:hover {
+    background-color: var(--cor-secundaria);
+}
+
+/* Imagem */
+
+.hero-image {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-image img {
+    width: 100%;
+    max-width: 520px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsividade - Hero */
+
+@media screen and (max-width: 768px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 50px 20px;
+        text-align: center;
+    }
+
+    .hero-content {
+        align-items: center;
+    }
+
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-description {
+        font-size: 1rem;
+    }
+
+    .hero-image img {
+        max-width: 400px;
+    }
+}
+
+/* Menu responsivo */
+
+#menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cor-branca);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
+
+/* Versão para celular */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        position: relative;
+        z-index: 10;
+    }
+
+    header .container {
+        position: relative;
+    }
+
+    #menu-button {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+
+        position: absolute;
+        top: calc(100% + 20px);
+        left: -20px;
+        right: -20px;
+
+        background-color: var(--cor-principal);
+        padding: 25px 20px;
+        text-align: center;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 8px;
+    }
+}
