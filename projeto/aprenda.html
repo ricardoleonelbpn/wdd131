@@ -1,0 +1,111 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aprenda HTML, CSS e JavaScript do zero com o DevStart.">
+    <meta name="author" content="Ricardo Nascimento Leonel">
+
+    <title>Aprenda | DevStart</title>
+
+    <link rel="stylesheet" href="estilo/index.css">
+    <link rel="stylesheet" href="estilo/index-mobile.css">
+    <link rel="stylesheet" href="estilo/aprenda.css">
+
+    <script src="scripts/index.js" defer></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="container">
+
+            <a href="index.html" class="logo">
+                DevStart<span>&lt;/&gt;</span>
+            </a>
+
+            <p>Aprender. Criar. Evoluir</p>
+
+            <button id="menu-button"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation">
+                <a href="index.html">Início</a>
+                <a href="aprenda.html">Aprenda</a>
+                <a href="index.html#recursos">Recursos</a>
+                <a href="formulario.html">Avaliação</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main>
+
+        <section class="aprenda">
+            <h1>Escolha por onde começar</h1>
+
+            <p class="aprenda-descricao">
+                Conheça as principais tecnologias
+                utilizadas no desenvolvimento web.
+            </p>
+
+            
+            <div class="container-cards">
+
+                <article class="card">
+                      <img src="imagens/html5-original.svg"
+                            alt="Logotipo HTML5"
+                            class="icone-tecnologia">
+                    <h2>HTML</h2>
+                    <p>
+                        Aprenda a estruturar páginas web,
+                        organizar conteúdos e utilizar tags HTML.
+                    </p>
+                    <a href="paginas/site-html.html">Começar HTML</a>
+                </article>
+
+                <article class="card">
+                      <img src="imagens/css3-original.svg"
+                        alt="Logotipo CSS3"
+                        class="icone-tecnologia">
+                    <h2>CSS</h2>
+                    <p>
+                        Aprenda a estilizar páginas, trabalhar com cores,
+                        fontes e criar layouts responsivos.
+                    </p>
+                    <a href="css.html">Começar CSS</a>
+                </article>
+
+                <article class="card">
+                    <img src="imagens/javascript-original.svg"
+                        alt="Logotipo JavaScript"
+                        class="icone-tecnologia">
+                    <h2>JavaScript</h2>
+                    <p>
+                        Aprenda lógica de programação, funções
+                        e como adicionar interatividade às páginas.
+                    </p>
+                    <a href="javascript.html">Começar JavaScript</a>
+                </article>
+
+            </div>
+
+
+        </section>
+
+    </main>
+
+    <footer>
+
+    </footer>
+
+</body>
+</html>

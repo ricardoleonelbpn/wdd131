@@ -1,0 +1,40 @@
+/* Versão para celular */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        position: relative;
+        z-index: 10;
+    }
+
+    header .container {
+        position: relative;
+    }
+
+    #menu-button {
+        display: block;
+    }
+
+    .navigation {
+        display: none;
+        flex-direction: column;
+        gap: 20px;
+
+        position: absolute;
+        top: calc(100% + 20px);
+        left: -20px;
+        right: -20px;
+
+        background-color: var(--cor-principal);
+        padding: 25px 20px;
+        text-align: center;
+    }
+
+    .navigation.active {
+        display: flex;
+    }
+
+    .navigation a {
+        padding: 8px;
+    }
+}
