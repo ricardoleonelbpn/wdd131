@@ -1,27 +1,961 @@
+
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
-    <title>Aprendendo HTML</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aprenda HTML do zero com o DevStart. Conheça a estrutura de documentos, tags, atributos, exemplos práticos e exercícios.">
+    <meta name="author" content="Ricardo Leonel">
+
+    <title>Aprenda HTML | DevStart</title>
+
+    <link rel="stylesheet" href="../estilo/index.css">
+    <link rel="stylesheet" href="../estilo/index-mobile.css">
+    <link rel="stylesheet" href="../paginas/pagina-estilo/html.css">
+
+    <script src="../scripts/index.js" defer></script>
 </head>
+
 <body>
 
-    <h1>Meu aprendizado em HTML</h1>
+    <header>
+        <div class="container">
 
-    <p>Estou começando a aprender
-       desenvolvimento web!</p>
+            <a href="../index.html" class="logo">
+                DevStart<span>&lt;/&gt;</span>
+            </a>
 
-    <h2>O que estou aprendendo?</h2>
+            <p>Aprender. Criar. Evoluir</p>
 
-    <ul>
-        <li>Estrutura HTML</li>
-        <li>Tags e elementos</li>
-        <li>Criação de páginas</li>
-    </ul>
+            <button id="menu-button"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
 
-    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML">
-        Aprenda mais sobre HTML
-    </a>
+            <nav class="navigation">
+                <a href="../index.html">Início</a>
+                <a href="../aprenda.html">Aprenda</a>
+                <a href="../index.html#recursos">Recursos</a>
+                <a href="../formulario.html">Avaliação</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="pagina-aula">
+
+        <!-- INTRODUÇÃO -->
+
+        <section id="introducao">
+
+            <h1>Aprenda HTML do zero</h1>
+
+            <p>
+                Seja bem-vindo à primeira aula do DevStart!
+                Nesta aula você vai conhecer os fundamentos do HTML
+                e aprender a criar a estrutura de uma página web.
+            </p>
+
+            <p>
+                Não é necessário ter conhecimento prévio.
+                Vamos aprender passo a passo, com explicações
+                simples e exemplos práticos.
+            </p>
+
+        </section>
+
+        <!-- O QUE É HTML -->
+
+        <section id="o-que-e-html">
+
+            <h2>1. O que é HTML?</h2>
+
+            <p>
+                HTML significa HyperText Markup Language,
+                que em português significa Linguagem de
+                Marcação de Hipertexto.
+            </p>
+
+            <p>
+                É a linguagem utilizada para estruturar
+                o conteúdo de páginas da internet.
+                Com ela podemos organizar textos, imagens,
+                links, listas, tabelas e formulários.
+            </p>
+
+            <p>
+                O HTML não é uma linguagem de programação,
+                mas sim uma linguagem de marcação.
+            </p>
+
+            <h3>Entendendo HTML, CSS e JavaScript</h3>
+
+            <p>
+                Imagine que estamos construindo uma casa:
+            </p>
+
+            <ul>
+                <li>
+                    <strong>HTML:</strong>
+                    representa a estrutura da casa,
+                    como paredes, portas e cômodos.
+                </li>
+
+                <li>
+                    <strong>CSS:</strong>
+                    representa a aparência,
+                    como cores, decoração e acabamento.
+                </li>
+
+                <li>
+                    <strong>JavaScript:</strong>
+                    adiciona funcionalidades e
+                    interatividade à página.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- ESTRUTURA HTML -->
+
+        <section id="estrutura-html">
+
+            <h2>2. Como funciona a estrutura de um documento HTML?</h2>
+
+            <p>
+                Todo documento HTML possui uma estrutura básica
+                que permite ao navegador interpretar e apresentar
+                corretamente o conteúdo da página.
+            </p>
+
+            <h3>Exemplo de estrutura básica:</h3>
+
+            <pre>
+                <code>&lt;!DOCTYPE html&gt;
+                    &lt;html lang="pt-BR"&gt;
+
+                    &lt;head&gt;
+                    &lt;meta charset="UTF-8"&gt;
+                    &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                    &lt;title&gt;Minha primeira página&lt;/title&gt;
+                    &lt;/head&gt;
+
+                    &lt;body&gt;
+
+                    &lt;h1&gt;Bem-vindo ao DevStart!&lt;/h1&gt;
+
+                    &lt;p&gt;Estou aprendendo HTML.&lt;/p&gt;
+
+                    &lt;/body&gt;
+
+                    &lt;/html&gt;
+                </code>
+            </pre>
+
+            <h3>Conhecendo cada elemento:</h3>
+
+            <ul>
+                <li>
+                    <strong>&lt;!DOCTYPE html&gt;:</strong>
+                    informa ao navegador que o documento utiliza HTML5.
+                </li>
+
+                <li>
+                    <strong>&lt;html&gt;:</strong>
+                    é o elemento principal que envolve todo o documento.
+                </li>
+
+                <li>
+                    <strong>lang="pt-BR":</strong>
+                    informa o idioma principal da página.
+                </li>
+
+                <li>
+                    <strong>&lt;head&gt;:</strong>
+                    contém configurações e informações do documento.
+                </li>
+
+                <li>
+                    <strong>&lt;meta charset="UTF-8"&gt;:</strong>
+                    permite utilizar caracteres especiais e acentos.
+                </li>
+
+                <li>
+                    <strong>&lt;title&gt;:</strong>
+                    define o título exibido na aba do navegador.
+                </li>
+
+                <li>
+                    <strong>&lt;body&gt;:</strong>
+                    contém o conteúdo apresentado ao visitante.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- TAGS, ELEMENTOS E ATRIBUTOS -->
+
+        <section id="tags-elementos">
+
+            <h2>3. O que são tags, elementos e atributos?</h2>
+
+            <p>
+                Para trabalhar com HTML, é importante compreender
+                três conceitos fundamentais: tags, elementos e atributos.
+            </p>
+
+            <h3>Tags</h3>
+
+            <p>
+                São marcações utilizadas para identificar
+                e organizar os diferentes tipos de conteúdo.
+            </p>
+
+            <pre><code>&lt;p&gt;Este é um parágrafo.&lt;/p&gt;</code></pre>
+
+            <p>
+                Nesse exemplo, temos uma tag de abertura
+                (&lt;p&gt;) e uma tag de fechamento (&lt;/p&gt;).
+            </p>
+
+            <h3>Elementos</h3>
+
+            <p>
+                Um elemento HTML normalmente é formado pela
+                tag de abertura, pelo conteúdo e pela tag
+                de fechamento.
+            </p>
+
+            <pre><code>&lt;h1&gt;Aprendendo HTML&lt;/h1&gt;</code></pre>
+
+            <h3>Atributos</h3>
+
+            <p>
+                São informações adicionais utilizadas para
+                configurar um elemento HTML.
+            </p>
+
+            <pre>
+                <code>&lt;a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"&gt;
+                    Aprenda HTML
+                    &lt;/a&gt;
+                </code>
+            </pre>
+
+            <p>
+                Nesse exemplo, o atributo <strong>href</strong>
+                informa o endereço para onde o link direciona.
+            </p>
+
+        </section>
+
+        <!-- PRINCIPAIS TAGS -->
+
+        <section id="principais-tags">
+
+            <h2>4. Principais tags HTML</h2>
+
+            <p>
+                Existem diversas tags HTML. Cada uma possui
+                uma finalidade específica na construção
+                de uma página web.
+            </p>
+
+            <h3>Tags de texto</h3>
+
+            <ul>
+                <li>
+                    <strong>&lt;h1&gt; até &lt;h6&gt;:</strong>
+                    criam títulos e subtítulos.
+                </li>
+
+                <li>
+                    <strong>&lt;p&gt;:</strong>
+                    cria parágrafos.
+                </li>
+
+                <li>
+                    <strong>&lt;strong&gt;:</strong>
+                    indica conteúdo de grande importância.
+                </li>
+
+                <li>
+                    <strong>&lt;em&gt;:</strong>
+                    destaca uma palavra ou expressão.
+                </li>
+            </ul>
+
+            <h3>Tags de links e imagens</h3>
+
+            <ul>
+                <li>
+                    <strong>&lt;a&gt;:</strong>
+                    cria links para outras páginas.
+                </li>
+
+                <li>
+                    <strong>&lt;img&gt;:</strong>
+                    adiciona imagens.
+                </li>
+            </ul>
+
+            <h3>Tags de listas</h3>
+
+            <ul>
+                <li>
+                    <strong>&lt;ul&gt;:</strong>
+                    cria listas não ordenadas.
+                </li>
+
+                <li>
+                    <strong>&lt;ol&gt;:</strong>
+                    cria listas ordenadas.
+                </li>
+
+                <li>
+                    <strong>&lt;li&gt;:</strong>
+                    define um item da lista.
+                </li>
+            </ul>
+
+            <h3>Tags de organização e semântica</h3>
+
+            <ul>
+                <li>
+                    <strong>&lt;header&gt;:</strong>
+                    define o cabeçalho.
+                </li>
+
+                <li>
+                    <strong>&lt;nav&gt;:</strong>
+                    define uma área de navegação.
+                </li>
+
+                <li>
+                    <strong>&lt;main&gt;:</strong>
+                    identifica o conteúdo principal.
+                </li>
+
+                <li>
+                    <strong>&lt;section&gt;:</strong>
+                    organiza uma seção temática.
+                </li>
+
+                <li>
+                    <strong>&lt;article&gt;:</strong>
+                    identifica um conteúdo independente.
+                </li>
+
+                <li>
+                    <strong>&lt;footer&gt;:</strong>
+                    define o rodapé.
+                </li>
+
+                <li>
+                    <strong>&lt;div&gt;:</strong>
+                    agrupa elementos sem atribuir significado semântico específico.
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- EXEMPLOS DE TEXTO -->
+
+        <section id="exemplo-textos">
+
+            <h2>5. Trabalhando com textos</h2>
+
+            <p>
+                Os títulos e parágrafos são elementos
+                fundamentais para organizar o conteúdo
+                de uma página.
+            </p>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+                <code>
+                    &lt;h1&gt;Meu primeiro site&lt;/h1&gt;
+
+                    &lt;h2&gt;Sobre mim&lt;/h2&gt;
+
+                    &lt;p&gt;
+                        Meu nome é Ricardo e estou aprendendo
+                        desenvolvimento web.
+                    &lt;/p&gt;
+
+                    &lt;h3&gt;Meus objetivos&lt;/h3&gt;
+
+                    &lt;p&gt;
+                        Quero aprender a criar páginas para internet.
+                    &lt;/p&gt;
+                </code>
+            </pre>
+
+        </section>
+
+        <!-- EXEMPLOS DE IMAGENS E LINKS -->
+
+        <section id="exemplo-imagens">
+
+            <h2>6. Adicionando imagens e links</h2>
+
+            <p>
+                As imagens ajudam a apresentar informações
+                visualmente, enquanto os links permitem
+                navegar entre diferentes páginas e sites.
+            </p>
+
+            <h3>Exemplo:</h3>
+
+            <pre>
+                <code>
+                    &lt;h2&gt;Conheça o HTML&lt;/h2&gt;
+
+                    &lt;img src="imagens/html5.png"
+                        alt="Logotipo da tecnologia HTML5"&gt;
+
+                    &lt;p&gt;
+                        Consulte a documentação oficial:
+                        &lt;a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"&gt;
+                            Documentação HTML
+                        &lt;/a&gt;
+                    &lt;/p&gt;
+                </code>
+            </pre>
+
+            <p>
+                O atributo <strong>alt</strong> fornece uma
+                descrição textual da imagem, ajudando pessoas
+                que utilizam leitores de tela e usuários
+                quando a imagem não pode ser carregada.
+            </p>
+
+            <p>
+                O atributo <strong>src</strong> indica o
+                caminho do arquivo de imagem.
+            </p>
+
+        </section>
+
+        <!-- EXEMPLOS DE LISTAS -->
+
+        <section id="exemplo-listas">
+
+            <h2>7. Criando listas</h2>
+
+            <p>
+                O HTML permite criar listas ordenadas e
+                não ordenadas para organizar informações.
+            </p>
+
+            <h3>Lista não ordenada:</h3>
+
+            <pre>
+                <code>
+                    &lt;h2&gt;O que vou aprender?&lt;/h2&gt;
+
+                    &lt;ul&gt;
+                        &lt;li&gt;Estrutura HTML&lt;/li&gt;
+                        &lt;li&gt;Tags e elementos&lt;/li&gt;
+                        &lt;li&gt;Links e imagens&lt;/li&gt;
+                    &lt;/ul&gt;
+                </code>
+            </pre>
+
+            <h3>Lista ordenada:</h3>
+
+            <pre>
+                <code>
+                    &lt;h2&gt;Etapas de aprendizagem&lt;/h2&gt;
+
+                    &lt;ol&gt;
+                        &lt;li&gt;Aprender HTML&lt;/li&gt;
+                        &lt;li&gt;Aprender CSS&lt;/li&gt;
+                        &lt;li&gt;Aprender JavaScript&lt;/li&gt;
+                    &lt;/ol&gt;
+                </code>
+            </pre>
+
+            <p>
+                A diferença é que &lt;ul&gt; cria uma lista
+                sem numeração, enquanto &lt;ol&gt; cria
+                uma lista ordenada.
+            </p>
+
+        </section>
+
+        <!-- HTML SEMÂNTICO -->
+
+        <section id="html-semantico">
+
+            <h2>8. Conhecendo o HTML semântico</h2>
+
+            <p>
+                HTML semântico significa utilizar elementos
+                que descrevem o significado e a função de
+                cada parte do conteúdo.
+            </p>
+
+            <p>
+                Isso ajuda os navegadores, mecanismos de busca
+                e tecnologias assistivas a compreender melhor
+                a organização da página.
+            </p>
+
+            <h3>Principais elementos semânticos:</h3>
+
+            <ul>
+                <li>
+                    <strong>header:</strong>
+                    cabeçalho da página ou de uma seção.
+                </li>
+
+                <li>
+                    <strong>nav:</strong>
+                    área de navegação.
+                </li>
+
+                <li>
+                    <strong>main:</strong>
+                    conteúdo principal.
+                </li>
+
+                <li>
+                    <strong>section:</strong>
+                    seção temática do conteúdo.
+                </li>
+
+                <li>
+                    <strong>article:</strong>
+                    conteúdo independente.
+                </li>
+
+                <li>
+                    <strong>footer:</strong>
+                    rodapé da página ou de uma seção.
+                </li>
+            </ul>
+
+            <h3>Exemplo de organização semântica:</h3>
+
+            <pre>
+                <code>
+                    &lt;header&gt;
+                        &lt;h1&gt;Meu site&lt;/h1&gt;
+                    &lt;/header&gt;
+
+                    &lt;nav&gt;
+                        &lt;a href="index.html"&gt;Início&lt;/a&gt;
+                    &lt;/nav&gt;
+
+                    &lt;main&gt;
+                        &lt;section&gt;
+                            &lt;h2&gt;Sobre o site&lt;/h2&gt;
+                            &lt;p&gt;Aprendendo HTML.&lt;/p&gt;
+                        &lt;/section&gt;
+
+                        &lt;article&gt;
+                            &lt;h2&gt;Minha primeira aula&lt;/h2&gt;
+                            &lt;p&gt;Conhecendo a estrutura HTML.&lt;/p&gt;
+                        &lt;/article&gt;
+                    &lt;/main&gt;
+
+                    &lt;footer&gt;
+                        &lt;p&gt;Todos os direitos reservados.&lt;/p&gt;
+                    &lt;/footer&gt;
+                </code>
+            </pre>
+
+        </section>
+
+        <!-- PROJETO PRÁTICO -->
+
+        <section id="projeto-pratico">
+
+            <h2>9. Criando sua primeira página HTML</h2>
+
+            <p>
+                Agora vamos juntar os conhecimentos adquiridos
+                em um pequeno projeto.
+            </p>
+
+            <p>
+                O objetivo é criar uma página simples
+                de apresentação pessoal.
+            </p>
+
+            <h3>Exemplo completo:</h3>
+
+            <pre>
+                <code>
+                    &lt;!DOCTYPE html&gt;
+                    &lt;html lang="pt-BR"&gt;
+
+                    &lt;head&gt;
+                        &lt;meta charset="UTF-8"&gt;
+                        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                        &lt;title&gt;Minha primeira página&lt;/title&gt;
+                    &lt;/head&gt;
+
+                    &lt;body&gt;
+
+                        &lt;header&gt;
+                            &lt;h1&gt;Minha primeira página HTML&lt;/h1&gt;
+                            &lt;p&gt;Aprendendo desenvolvimento web com DevStart.&lt;/p&gt;
+                        &lt;/header&gt;
+
+                        &lt;main&gt;
+
+                            &lt;section&gt;
+                                &lt;h2&gt;Sobre mim&lt;/h2&gt;
+                                &lt;p&gt;
+                                    Estou começando minha jornada
+                                    no desenvolvimento web.
+                                &lt;/p&gt;
+                            &lt;/section&gt;
+
+                            &lt;section&gt;
+                                &lt;h2&gt;O que estou aprendendo?&lt;/h2&gt;
+
+                                &lt;ul&gt;
+                                    &lt;li&gt;HTML&lt;/li&gt;
+                                    &lt;li&gt;CSS&lt;/li&gt;
+                                    &lt;li&gt;JavaScript&lt;/li&gt;
+                                &lt;/ul&gt;
+                            &lt;/section&gt;
+
+                        &lt;/main&gt;
+
+                        &lt;footer&gt;
+                            &lt;p&gt;Minha primeira experiência com HTML!&lt;/p&gt;
+                        &lt;/footer&gt;
+
+                    &lt;/body&gt;
+                    &lt;/html&gt;
+                </code>
+            </pre>
+
+            <h3>O que você aprendeu?</h3>
+
+            <ul>
+                <li>Criar a estrutura de um documento HTML.</li>
+                <li>Organizar conteúdo com títulos e parágrafos.</li>
+                <li>Utilizar listas.</li>
+                <li>Separar conteúdo em seções.</li>
+                <li>Construir cabeçalho e rodapé.</li>
+            </ul>
+
+        </section>
+
+        <!-- VIDEOAULAS -->
+
+        <section id="videoaulas">
+
+            <h2>10. Aprenda também com vídeos</h2>
+
+            <p>
+                Se você prefere aprender assistindo a vídeos,
+                confira as aulas abaixo para complementar
+                seus estudos.
+            </p>
+
+            <h3>HTML5 na prática — IESDE</h3>
+
+            <p>
+                Aula sobre estrutura básica, tags,
+                atributos e semântica HTML.
+            </p>
+
+            <div class="video-container">
+
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/6YVBTft4ASY"
+                    title="HTML5 na prática: estrutura básica, tags e semântica - IESDE"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+
+            </div>
+
+            <h3>Curso de HTML5 e CSS3 — Curso em Vídeo</h3>
+
+            <p>
+                O professor Gustavo Guanabara apresenta
+                uma sequência de aulas para quem deseja
+                começar a aprender desenvolvimento web.
+            </p>
+
+            <p>
+                <a href="https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Assistir à playlist completa no YouTube
+                </a>
+            </p>
+
+        </section>
+
+        <!-- REFERÊNCIAS -->
+
+        <section id="referencias">
+
+            <h2>11. Referências e materiais complementares</h2>
+
+            <p>
+                Quer aprofundar seus conhecimentos?
+                Consulte também as documentações e materiais
+                utilizados como apoio nesta aula.
+            </p>
+
+            <h3>Documentação e leitura</h3>
+
+            <ul>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        MDN Web Docs — HTML
+                    </a>
+                    <p>
+                        Documentação sobre HTML, elementos,
+                        atributos e conceitos fundamentais.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        MDN — Estruturando conteúdo com HTML
+                    </a>
+                    <p>
+                        Material de estudo sobre a organização
+                        de documentos e conteúdos.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://www.w3.org/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        W3C — World Wide Web Consortium
+                    </a>
+                    <p>
+                        Organização responsável pelo desenvolvimento
+                        de padrões importantes para a Web.
+                    </p>
+                </li>
+
+            </ul>
+
+            <h3>Videoaulas</h3>
+
+            <ul>
+
+                <li>
+                    IESDE — HTML5 na prática:
+                    estrutura básica, tags e semântica.
+                    <a href="https://www.youtube.com/watch?v=6YVBTft4ASY"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Assistir no YouTube
+                    </a>
+                </li>
+
+                <li>
+                    Curso em Vídeo — Gustavo Guanabara:
+                    <a href="https://www.youtube.com/playlist?list=PLHz_AreHm4dkZ9-atkcmcBaMZdmLHft8n"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Curso HTML5 e CSS3 — Módulo 1
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- EXERCÍCIOS -->
+
+        <section id="exercicios">
+
+            <h2>12. Pratique o que aprendeu</h2>
+
+            <p>
+                Chegou a hora de colocar seus conhecimentos
+                em prática!
+            </p>
+
+            <h3>Exercício 1 — Conhecimentos básicos</h3>
+
+            <p>
+                Responda às perguntas abaixo para revisar
+                os conceitos apresentados nesta aula.
+            </p>
+
+            <form>
+
+                <fieldset>
+
+                    <legend>1. O que significa HTML?</legend>
+
+                    <label>
+                        <input type="radio" name="pergunta1" value="a">
+                        HyperText Markup Language
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta1" value="b">
+                        HighText Machine Language
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta1" value="c">
+                        Hyper Transfer Main Language
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        2. Qual tag contém o conteúdo visível da página?
+                    </legend>
+
+                    <label>
+                        <input type="radio" name="pergunta2" value="a">
+                        &lt;head&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta2" value="b">
+                        &lt;body&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta2" value="c">
+                        &lt;title&gt;
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>3. Qual tag cria um link?</legend>
+
+                    <label>
+                        <input type="radio" name="pergunta3" value="a">
+                        &lt;img&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta3" value="b">
+                        &lt;p&gt;
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta3" value="c">
+                        &lt;a&gt;
+                    </label>
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>
+                        4. Qual atributo descreve uma imagem?
+                    </legend>
+
+                    <label>
+                        <input type="radio" name="pergunta4" value="a">
+                        href
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta4" value="b">
+                        alt
+                    </label>
+
+                    <label>
+                        <input type="radio" name="pergunta4" value="c">
+                        src
+                    </label>
+
+                </fieldset>
+
+            </form>
+
+            <h3>Exercício 2 — Prática de código</h3>
+
+            <p>
+                Crie um documento HTML contendo:
+            </p>
+
+            <ol>
+                <li>Um título principal com seu nome.</li>
+                <li>Um parágrafo falando sobre você.</li>
+                <li>Um subtítulo chamado "Meus objetivos".</li>
+                <li>Uma lista com três objetivos de aprendizagem.</li>
+                <li>Um link para um site de sua preferência.</li>
+            </ol>
+
+            <h3>Exercício 3 — Desafio DevStart</h3>
+
+            <p>
+                Crie uma página pessoal utilizando as tags
+                semânticas header, main, section e footer.
+            </p>
+
+            <p>
+                O objetivo é aplicar os conhecimentos
+                adquiridos sem copiar o exemplo anterior.
+            </p>
+
+        </section>
+
+        <!-- CONCLUSÃO -->
+
+        <section id="conclusao">
+
+            <h2>Parabéns por concluir sua primeira aula!</h2>
+
+            <p>
+                Você conheceu os fundamentos do HTML,
+                aprendeu a estruturar documentos,
+                utilizar tags e atributos e criar
+                uma página simples.
+            </p>
+
+            <p>
+                Continue praticando! O desenvolvimento web
+                é construído com estudo, dedicação e prática.
+            </p>
+
+            <a href="../index.html">
+                Voltar para a página inicial
+            </a>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © <span id="anoatual"></span> 🍀 Ricardo Leonel 🍀 São Paulo
+        </p>
+
+        <p id="ultimaModificacao"></p>
+
+        <p>
+            <a href="../referencias.html">Referências</a>
+        </p>
+
+    </footer>
 
 </body>
 </html>
