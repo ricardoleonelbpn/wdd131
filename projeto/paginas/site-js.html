@@ -1,0 +1,936 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aprenda HTML do zero com o DevStart. Conheça a estrutura de documentos, tags, atributos, exemplos práticos e exercícios.">
+    <meta name="author" content="Ricardo Leonel">
+
+    <title>Aprenda JavaScript | DevStart</title>
+
+    <link rel="stylesheet" href="../estilo/index.css">
+    <link rel="stylesheet" href="../paginas/pagina-estilo/conteudo.css">
+
+    <script src="../scripts/index.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                DevStart<span>&lt;/&gt;</span>
+            </a>
+
+            <p>Aprender. Criar. Evoluir</p>
+
+            <button id="menu-button"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation">
+                <a href="../index.html">Início</a>
+                <a href="../aprenda.html">Aprenda</a>
+                <a href="../referencias.html">Recursos</a>
+                <a href="../formulario.html">Avaliação</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="pagina-aula">
+
+        <!-- INTRODUÇÃO -->
+        <section id="introducao">
+            <h1>Aprenda JavaScript: primeiros passos na programação</h1>
+
+            <p>
+                Bem-vindo à aula de JavaScript do DevStart! Nesta página,
+                você vai conhecer os conceitos fundamentais dessa linguagem
+                e aprender como utilizá-la para criar páginas web interativas.
+            </p>
+
+            <p>
+                Se você já estudou HTML e CSS, está pronto para dar o próximo
+                passo. Agora, vamos aprender a adicionar funcionalidades às
+                páginas, responder a ações dos usuários e manipular conteúdos
+                diretamente no navegador.
+            </p>
+
+            <p><strong>O que você vai aprender:</strong></p>
+
+            <ul>
+                <li>O que é JavaScript e para que serve.</li>
+                <li>Como adicionar JavaScript a uma página HTML.</li>
+                <li>Variáveis, tipos de dados e operadores.</li>
+                <li>Estruturas condicionais e de repetição.</li>
+                <li>Funções e arrays.</li>
+                <li>Como selecionar e modificar elementos HTML.</li>
+                <li>Como criar interações com eventos.</li>
+            </ul>
+        </section>
+
+        <!-- O QUE É JAVASCRIPT -->
+        <section id="o-que-e-js">
+            <h2>1. O que é JavaScript?</h2>
+
+            <p>
+                JavaScript é uma linguagem de programação utilizada para
+                adicionar interatividade e funcionalidades às páginas web.
+                Com ela, podemos fazer com que uma página responda às ações
+                dos usuários.
+            </p>
+
+            <p>
+                Enquanto o HTML organiza o conteúdo e o CSS define sua
+                aparência, o JavaScript controla comportamentos e interações.
+            </p>
+
+            <h3>Entendendo a diferença</h3>
+
+            <ul>
+                <li><strong>HTML:</strong> estrutura o conteúdo da página.</li>
+                <li><strong>CSS:</strong> controla cores, fontes, tamanhos e layouts.</li>
+                <li><strong>JavaScript:</strong> adiciona comportamentos e interatividade.</li>
+            </ul>
+
+            <h3>O que podemos fazer com JavaScript?</h3>
+
+            <ul>
+                <li>Criar menus que abrem e fecham.</li>
+                <li>Validar formulários.</li>
+                <li>Mostrar mensagens quando um botão é clicado.</li>
+                <li>Atualizar conteúdos sem recarregar a página.</li>
+                <li>Criar jogos, calculadoras e aplicações interativas.</li>
+            </ul>
+        </section>
+
+        <!-- COMO FUNCIONA -->
+        <section id="como-funciona-js">
+            <h2>2. Como adicionar JavaScript ao HTML?</h2>
+
+            <p>
+                Existem diferentes maneiras de utilizar JavaScript em uma
+                página HTML. Uma das mais recomendadas é criar um arquivo
+                externo com a extensão <strong>.js</strong>.
+            </p>
+
+            <h3>JavaScript externo</h3>
+
+            <p>
+                Primeiro, crie um arquivo chamado <strong>script.js</strong>
+                dentro de uma pasta chamada scripts.
+            </p>
+
+            <p>
+                Depois, conecte esse arquivo ao HTML utilizando a tag
+                <strong>&lt;script&gt;</strong>.
+            </p>
+
+            <pre><code>&lt;script src="scripts/script.js" defer&gt;&lt;/script&gt;</code></pre>
+
+            <p>
+                O atributo <strong>src</strong> indica o caminho do arquivo
+                JavaScript. Já o atributo <strong>defer</strong> faz com que
+                o navegador execute o script depois de analisar o HTML.
+            </p>
+
+            <h3>Primeiro exemplo: Olá, mundo!</h3>
+
+            <p>
+                No arquivo JavaScript, escreva:
+            </p>
+
+            <pre><code>console.log("Olá, mundo!");</code></pre>
+
+            <p>
+                Esse comando mostra uma mensagem no console do navegador.
+                Você pode abrir as ferramentas de desenvolvedor do navegador
+                e acessar a aba Console para visualizar o resultado.
+            </p>
+        </section>
+
+        <!-- SINTAXE -->
+        <section id="sintaxe-js">
+            <h2>3. Sintaxe básica do JavaScript</h2>
+
+            <p>
+                A sintaxe representa as regras utilizadas para escrever
+                instruções em uma linguagem de programação. Em JavaScript,
+                cada instrução representa uma ação que o navegador pode executar.
+            </p>
+
+            <h3>Comentários</h3>
+
+            <p>
+                Comentários são textos inseridos no código para explicar
+                seu funcionamento. Eles não são executados pelo navegador.
+            </p>
+
+            <pre><code>// Este é um comentário de uma linha
+
+                /*
+                Este é um comentário
+                com várias linhas
+                */</code></pre>
+
+            <h3>Exemplo de instrução</h3>
+
+            <pre><code>console.log("Estou aprendendo JavaScript!");</code></pre>
+
+            <p>
+                O comando <strong>console.log()</strong> é utilizado para
+                exibir informações no console, sendo muito útil durante
+                o aprendizado e a identificação de erros.
+            </p>
+        </section>
+
+        <!-- VARIÁVEIS -->
+        <section id="variaveis-js">
+            <h2>4. Variáveis e constantes</h2>
+
+            <p>
+                Variáveis são espaços utilizados para armazenar informações
+                durante a execução de um programa. Esses valores podem ser
+                utilizados e, dependendo da declaração, modificados.
+            </p>
+
+            <p>
+                Em JavaScript, utilizamos principalmente duas palavras-chave
+                para declarar variáveis: <strong>let</strong> e
+                <strong>const</strong>.
+            </p>
+
+            <h3>Utilizando let</h3>
+
+            <p>
+                A palavra-chave <strong>let</strong> permite criar uma
+                variável cujo valor pode ser alterado.
+            </p>
+
+            <pre><code>let nome = "Ricardo";
+
+                nome = "Carlos";
+
+                console.log(nome);
+            </code></pre>
+
+            <p>
+                Resultado: Carlos.
+            </p>
+
+            <h3>Utilizando const</h3>
+
+            <p>
+                A palavra-chave <strong>const</strong> é utilizada quando
+                não queremos reatribuir outro valor à variável.
+            </p>
+
+            <pre><code>const idade = 26;
+
+                console.log(idade);
+            </code></pre>
+
+            <p>
+                Uma constante não pode receber uma nova atribuição depois
+                de declarada.
+            </p>
+
+            <h3>Quando utilizar cada uma?</h3>
+
+            <ul>
+                <li><strong>let:</strong> quando o valor precisa mudar.</li>
+                <li><strong>const:</strong> quando a variável não será reatribuída.</li>
+            </ul>
+        </section>
+
+        <!-- TIPOS DE DADOS -->
+        <section id="tipos-dados-js">
+            <h2>5. Tipos de dados</h2>
+
+            <p>
+                Os tipos de dados definem quais tipos de valores podemos
+                armazenar e utilizar em JavaScript.
+            </p>
+
+            <h3>Principais tipos de dados</h3>
+
+            <ul>
+                <li>
+                    <strong>String:</strong> representa textos.
+                    <pre><code>let nome = "Ricardo";</code></pre>
+                </li>
+
+                <li>
+                    <strong>Number:</strong> representa números inteiros ou decimais.
+                    <pre><code>let preco = 29.90;</code></pre>
+                </li>
+
+                <li>
+                    <strong>Boolean:</strong> representa valores verdadeiros ou falsos.
+                    <pre><code>let aprovado = true;</code></pre>
+                </li>
+
+                <li>
+                    <strong>Array:</strong> permite armazenar vários valores em uma lista.
+                    <pre><code>let frutas = ["Maçã", "Banana", "Uva"];</code></pre>
+                </li>
+
+                <li>
+                    <strong>Object:</strong> permite organizar informações em propriedades.
+                    <pre><code>let aluno = {
+                        nome: "Ricardo",
+                        idade: 26
+                        };
+                    </code></pre>
+                </li>
+            </ul>
+        </section>
+
+        <!-- OPERADORES -->
+        <section id="operadores-js">
+            <h2>6. Operadores</h2>
+
+            <p>
+                Operadores são símbolos utilizados para realizar cálculos,
+                comparar valores e combinar condições.
+            </p>
+
+            <h3>Operadores aritméticos</h3>
+
+            <p>São utilizados para realizar operações matemáticas.</p>
+
+            <pre><code>let numero1 = 10;
+                let numero2 = 5;
+
+                console.log(numero1 + numero2); // 15
+                console.log(numero1 - numero2); // 5
+                console.log(numero1 * numero2); // 50
+                console.log(numero1 / numero2); // 2
+            </code></pre>
+
+            <h3>Operadores de comparação</h3>
+
+            <p>
+                São utilizados para comparar valores. O resultado de uma
+                comparação é verdadeiro (true) ou falso (false).
+            </p>
+
+            <pre><code>let idade = 18;
+
+                console.log(idade > 18);  // false
+                console.log(idade < 18);  // false
+                console.log(idade === 18); // true
+                console.log(idade !== 18); // false
+            </code></pre>
+
+            <h3>Operadores lógicos</h3>
+
+            <ul>
+                <li><strong>&&:</strong> verdadeiro quando as duas condições são verdadeiras.</li>
+                <li><strong>||:</strong> verdadeiro quando pelo menos uma condição é verdadeira.</li>
+                <li><strong>!:</strong> inverte o valor lógico.</li>
+            </ul>
+
+            <pre><code>let idade = 20;
+                let possuiCadastro = true;
+
+                console.log(idade >= 18 && possuiCadastro);
+            </code></pre>
+        </section>
+
+        <!-- CONDICIONAIS -->
+        <section id="condicoes-js">
+            <h2>7. Estruturas condicionais</h2>
+
+            <p>
+                As estruturas condicionais permitem que um programa tome
+                decisões de acordo com determinadas condições.
+            </p>
+
+            <h3>Utilizando if e else</h3>
+
+            <p>
+                O <strong>if</strong> executa um bloco de código quando
+                uma condição é verdadeira. O <strong>else</strong> executa
+                outro bloco quando a condição não é atendida.
+            </p>
+
+            <pre><code>let idade = 20;
+
+                if (idade >= 18) {
+                    console.log("Maior de idade");
+                } else {
+                    console.log("Menor de idade");
+                }
+            </code></pre>
+
+            <h3>Utilizando else if</h3>
+
+            <p>
+                Podemos utilizar <strong>else if</strong> quando precisamos
+                verificar mais de uma condição.
+            </p>
+
+            <pre><code>let nota = 8;
+
+                if (nota >= 7) {
+                    console.log("Aprovado");
+                } else if (nota >= 5) {
+                    console.log("Recuperação");
+                } else {
+                    console.log("Reprovado");
+                }
+            </code></pre>
+        </section>
+
+        <!-- REPETIÇÕES -->
+        <section id="repeticoes-js">
+            <h2>8. Estruturas de repetição</h2>
+
+            <p>
+                As estruturas de repetição permitem executar um bloco de
+                código várias vezes, sem precisar escrever a mesma instrução
+                repetidamente.
+            </p>
+
+            <h3>Utilizando for</h3>
+
+            <p>
+                O <strong>for</strong> é utilizado quando queremos repetir
+                uma instrução seguindo uma condição.
+            </p>
+
+            <pre><code>for (let i = 1; i <= 5; i++) {
+                console.log("Número: " + i);
+                }
+            </code></pre>
+
+            <p>
+                Nesse exemplo, o código será executado cinco vezes,
+                mostrando os números de 1 até 5.
+            </p>
+
+            <h3>Utilizando while</h3>
+
+            <p>
+                O <strong>while</strong> executa um bloco de código enquanto
+                determinada condição for verdadeira.
+            </p>
+
+            <pre><code>let contador = 1;
+
+                while (contador <= 5) {
+                    console.log(contador);
+                    contador++;
+                }
+            </code></pre>
+
+            <p>
+                É importante atualizar a variável de controle para evitar
+                repetições infinitas.
+            </p>
+        </section>
+
+        <!-- FUNÇÕES -->
+        <section id="funcoes-js">
+            <h2>9. Funções</h2>
+
+            <p>
+                Funções são blocos de código que realizam uma tarefa
+                específica. Elas permitem reutilizar instruções sem
+                precisar escrever o mesmo código várias vezes.
+            </p>
+
+            <h3>Criando uma função</h3>
+
+            <pre><code>function saudacao() {
+                console.log("Olá! Seja bem-vindo ao DevStart.");
+                }
+                saudacao();
+            </code></pre>
+
+            <p>
+                Para executar uma função, precisamos chamá-la pelo seu nome,
+                utilizando parênteses.
+            </p>
+
+            <h3>Funções com parâmetros</h3>
+
+            <p>
+                Os parâmetros permitem receber informações para serem
+                utilizadas dentro de uma função.
+            </p>
+
+            <pre><code>function somar(numero1, numero2) {
+                    return numero1 + numero2;
+                }
+
+                let resultado = somar(10, 5);
+
+                console.log(resultado); // 15
+            </code></pre>
+
+            <p>
+                Nesse exemplo, a função recebe dois números e utiliza
+                <strong>return</strong> para devolver o resultado da soma.
+            </p>
+        </section>
+
+        <!-- ARRAYS -->
+        <section id="arrays-js">
+            <h2>10. Arrays: trabalhando com listas</h2>
+
+            <p>
+                Um array é uma estrutura que permite armazenar vários valores
+                dentro de uma única variável. Cada elemento possui uma posição,
+                chamada índice, que começa em zero.
+            </p>
+
+            <h3>Criando um array</h3>
+
+            <pre><code>let linguagens = [
+                    "HTML",
+                    "CSS",
+                    "JavaScript"
+                ];
+
+                console.log(linguagens[0]); // HTML
+                console.log(linguagens[1]); // CSS
+                console.log(linguagens[2]); // JavaScript
+            </code></pre>
+
+            <h3>Adicionando um elemento</h3>
+
+            <p>
+                O método <strong>push()</strong> adiciona um novo elemento
+                ao final do array.
+            </p>
+
+            <pre><code>linguagens.push("Python");
+
+                console.log(linguagens);
+            </code></pre>
+
+            <h3>Quantidade de elementos</h3>
+
+            <p>
+                A propriedade <strong>length</strong> informa quantos
+                elementos existem no array.
+            </p>
+
+            <pre><code>console.log(linguagens.length);</code></pre>
+        </section>
+
+        <!-- DOM -->
+        <section id="dom-js">
+            <h2>11. DOM: manipulando elementos HTML</h2>
+
+            <p>
+                DOM significa Document Object Model. É uma representação
+                da estrutura HTML que permite ao JavaScript acessar e
+                modificar os elementos de uma página.
+            </p>
+
+            <p>
+                Com o DOM, podemos alterar textos, modificar estilos,
+                adicionar elementos e responder às ações dos usuários.
+            </p>
+
+            <h3>Selecionando um elemento</h3>
+
+            <p>
+                O método <strong>document.querySelector()</strong> permite
+                selecionar um elemento HTML utilizando seletores semelhantes
+                aos do CSS.
+            </p>
+
+            <pre><code>// Seleciona um elemento pelo ID
+                const titulo = document.querySelector("#titulo");
+
+                // Seleciona um elemento pela classe
+                const mensagem = document.querySelector(".mensagem");
+            </code></pre>
+
+            <h3>Alterando um texto</h3>
+
+            <p>Imagine que temos o seguinte elemento HTML:</p>
+
+            <pre><code>&lt;h2 id="titulo"&gt;Olá, visitante!&lt;/h2&gt;</code></pre>
+
+            <p>Podemos alterar seu conteúdo com JavaScript:</p>
+
+            <pre><code>const titulo = document.querySelector("#titulo");
+
+                titulo.textContent = "Bem-vindo ao DevStart!";
+            </code></pre>
+
+            <p>
+                A propriedade <strong>textContent</strong> permite modificar
+                o texto que aparece dentro do elemento selecionado.
+            </p>
+        </section>
+
+        <!-- EVENTOS -->
+        <section id="eventos-js">
+            <h2>12. Eventos: criando interatividade</h2>
+
+            <p>
+                Eventos são ações que acontecem na página, como clicar em
+                um botão, digitar em um campo ou enviar um formulário.
+                O JavaScript pode detectar essas ações e executar comandos
+                em resposta.
+            </p>
+
+            <h3>Evento de clique</h3>
+
+            <p>
+                O método <strong>addEventListener()</strong> permite
+                identificar quando um evento acontece em determinado elemento.
+            </p>
+
+            <p>Exemplo de HTML:</p>
+
+            <pre><code>&lt;button id="botao"&gt;Clique aqui&lt;/button&gt;</code></pre>
+
+            <p>Exemplo de JavaScript:</p>
+
+            <pre><code>const botao = document.querySelector("#botao");
+
+                    botao.addEventListener("click", function() {
+                        alert("Você clicou no botão!");
+                });
+            </code></pre>
+
+            <p>
+                Nesse exemplo, quando o usuário clicar no botão,
+                o navegador exibirá uma mensagem.
+            </p>
+        </section>
+
+        <!-- EXEMPLO PRÁTICO -->
+        <section id="exemplo-pratico">
+            <h2>13. Exemplo prático: criando uma interação</h2>
+
+            <p>
+                Agora vamos reunir alguns dos conceitos apresentados para
+                entender como HTML, CSS e JavaScript trabalham juntos.
+            </p>
+
+            <p>
+                Nosso objetivo será criar um botão que altera o texto de
+                uma mensagem quando o usuário clicar nele.
+            </p>
+
+            <h3>Etapa 1: HTML</h3>
+
+            <pre><code>&lt;h2 id="mensagem"&gt;Olá, visitante!&lt;/h2&gt;
+
+                &lt;button id="botao"&gt;Alterar mensagem&lt;/button&gt;
+            </code></pre>
+
+            <h3>Etapa 2: JavaScript</h3>
+
+            <pre><code>const mensagem = document.querySelector("#mensagem");
+                const botao = document.querySelector("#botao");
+
+                botao.addEventListener("click", () => {
+                    mensagem.textContent = "Você está aprendendo JavaScript!";
+                });
+            </code></pre>
+
+            <h3>Como funciona?</h3>
+
+            <ol>
+                <li>O JavaScript seleciona o título e o botão pelo ID.</li>
+                <li>O addEventListener identifica o clique no botão.</li>
+                <li>Quando o clique acontece, a função é executada.</li>
+                <li>O textContent modifica o texto do título.</li>
+            </ol>
+
+            <p>
+                Esse é um exemplo simples de como o JavaScript transforma
+                uma página estática em uma página interativa.
+            </p>
+        </section>
+
+        <!-- VIDEOAULAS -->
+        <section id="videoaulas">
+            <h2>14. Videoaulas para aprender JavaScript</h2>
+
+            <p>
+                Os vídeos abaixo complementam o conteúdo desta página.
+                Assista às aulas, acompanhe os exemplos e tente reproduzir
+                os códigos no seu próprio editor.
+            </p>
+
+            <h3>JavaScript em 10 minutos: introdução</h3>
+
+            <p>
+                Uma introdução rápida para conhecer JavaScript, variáveis,
+                tipos de dados, funções e manipulação do DOM.
+            </p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/NLxbx8zPy9w"
+                    title="Aprenda JavaScript em 10 minutos"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <h3>Curso completo de JavaScript para iniciantes</h3>
+
+            <p>
+                Uma aula mais aprofundada sobre os fundamentos da linguagem,
+                com exemplos de variáveis, operadores, condições, repetições,
+                funções, arrays, objetos, DOM e eventos.
+            </p>
+
+            <div class="video-container">
+                <iframe
+                    src="https://www.youtube.com/embed/aA31cVca_hI"
+                    title="Fundamentos de programação com JavaScript"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+        </section>
+
+        <!-- EXERCÍCIOS -->
+        <section id="exercicios">
+            <h2>15. Exercícios: teste seus conhecimentos</h2>
+
+            <p>
+                Agora que você estudou os conceitos básicos de JavaScript,
+                responda às questões para verificar o que aprendeu.
+            </p>
+
+            <fieldset>
+                <legend>1. Qual é a principal função do JavaScript em uma página web?</legend>
+
+                <label>
+                    <input type="radio" name="questao1" value="a">
+                    Organizar a estrutura do conteúdo.
+                </label>
+
+                <label>
+                    <input type="radio" name="questao1" value="b">
+                    Adicionar interatividade e comportamentos.
+                </label>
+
+                <label>
+                    <input type="radio" name="questao1" value="c">
+                    Definir somente as cores da página.
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2. Qual palavra-chave é utilizada para declarar uma constante?</legend>
+
+                <label>
+                    <input type="radio" name="questao2" value="a">
+                    let
+                </label>
+
+                <label>
+                    <input type="radio" name="questao2" value="b">
+                    var
+                </label>
+
+                <label>
+                    <input type="radio" name="questao2" value="c">
+                    const
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>3. Qual operador verifica se dois valores são estritamente iguais?</legend>
+
+                <label>
+                    <input type="radio" name="questao3" value="a">
+                    =
+                </label>
+
+                <label>
+                    <input type="radio" name="questao3" value="b">
+                    ===
+                </label>
+
+                <label>
+                    <input type="radio" name="questao3" value="c">
+                    +
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>4. Qual estrutura é utilizada para executar um código enquanto uma condição for verdadeira?</legend>
+
+                <label>
+                    <input type="radio" name="questao4" value="a">
+                    while
+                </label>
+
+                <label>
+                    <input type="radio" name="questao4" value="b">
+                    const
+                </label>
+
+                <label>
+                    <input type="radio" name="questao4" value="c">
+                    return
+                </label>
+            </fieldset>
+
+            <fieldset>
+                <legend>5. Qual método permite detectar um evento em um elemento HTML?</legend>
+
+                <label>
+                    <input type="radio" name="questao5" value="a">
+                    console.log()
+                </label>
+
+                <label>
+                    <input type="radio" name="questao5" value="b">
+                    addEventListener()
+                </label>
+
+                <label>
+                    <input type="radio" name="questao5" value="c">
+                    querySelector()
+                </label>
+            </fieldset>
+
+            <h3>Desafio prático</h3>
+
+            <p>
+                Crie uma pequena página HTML com um título e um botão.
+                Utilize JavaScript para modificar o texto do título
+                quando o botão for clicado.
+            </p>
+
+            <p>
+                <strong>Dica:</strong> utilize querySelector(),
+                addEventListener() e textContent.
+            </p>
+        </section>
+
+        <!-- CONCLUSÃO -->
+        <section id="conclusao">
+            <h2>Parabéns! Você concluiu os fundamentos de JavaScript.</h2>
+
+            <p>
+                Agora você conhece os principais conceitos para começar
+                a desenvolver funcionalidades utilizando JavaScript.
+                Continue praticando, modificando exemplos e criando
+                pequenos projetos.
+            </p>
+
+            <p>
+                Lembre-se: aprender programação exige prática.
+                Não se preocupe em memorizar todos os comandos de uma vez.
+                O mais importante é compreender a lógica e saber como
+                pesquisar e aplicar os conceitos.
+            </p>
+
+            <p>
+                Você já estudou HTML, CSS e JavaScript. Essas três tecnologias
+                formam a base do desenvolvimento front-end na web.
+            </p>
+
+            <a href="../index.html">Voltar à página inicial</a>
+        </section>
+
+        <!-- REFERÊNCIAS -->
+        <section id="referencias">
+            <h2>16. Materiais complementares e referências</h2>
+
+            <p>
+                Quer aprofundar seus conhecimentos? Consulte os materiais
+                abaixo para continuar estudando JavaScript.
+            </p>
+
+            <h3>Documentação e tutoriais</h3>
+
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting"
+                    target="_blank" rel="noopener noreferrer">
+                        MDN Web Docs – Primeiros passos com JavaScript
+                    </a>
+                    <p>
+                        Guia para iniciantes com explicações e atividades
+                        sobre os fundamentos da linguagem.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide"
+                    target="_blank" rel="noopener noreferrer">
+                        MDN Web Docs – Guia JavaScript
+                    </a>
+                    <p>
+                        Documentação para estudar sintaxe, tipos de dados,
+                        funções, operadores e outros recursos.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/js/"
+                    target="_blank" rel="noopener noreferrer">
+                        W3Schools – JavaScript Tutorial
+                    </a>
+                    <p>
+                        Tutoriais e exemplos práticos para experimentar
+                        diferentes recursos da linguagem.
+                    </p>
+                </li>
+            </ul>
+
+            <h3>Pratique programação</h3>
+
+            <ul>
+                <li>
+                    <a href="https://www.freecodecamp.org/portuguese/"
+                    target="_blank" rel="noopener noreferrer">
+                        freeCodeCamp
+                    </a>
+                    <p>
+                        Plataforma gratuita com atividades e projetos
+                        para desenvolver habilidades de programação.
+                    </p>
+                </li>
+
+                <li>
+                    <a href="https://javascript.info/"
+                    target="_blank" rel="noopener noreferrer">
+                        JavaScript.info
+                    </a>
+                    <p>
+                        Material detalhado para aprofundar os conhecimentos
+                        na linguagem JavaScript.
+                    </p>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+     <footer>
+
+        <p>
+            © <span id="anoatual"></span> 🍀 Ricardo Leonel 🍀 São Paulo
+        </p>
+
+        <p id="ultimaModificacao"></p>
+
+        <p>
+            <a href="../referencias.html">Referências</a>
+        </p>
+
+    </footer>
+</body>
+</html>

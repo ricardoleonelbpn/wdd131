@@ -1,202 +1,394 @@
 
-<header>
-    <div class="container">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-        <a href="index.html" class="logo">
-            DevStart<span>&lt;/&gt;</span>
-        </a>
+    <meta name="description" content="Consulte as referências, documentações e materiais utilizados na elaboração dos conteúdos educacionais do DevStart.">
 
-        <p>Aprender. Criar. Evoluir</p>
+    <meta name="author" content="Ricardo Leonel">
 
-        <button id="menu-button"
-            aria-label="Abrir menu"
-            aria-expanded="false">
-            ☰
-        </button>
+    <title>Recursos e Referências | DevStart</title>
 
-        <nav class="navigation">
-            <a href="index.html">Início</a>
-            <a href="aprenda.html">Aprenda</a>
-            <a href="index.html#recursos">Recursos</a>
-            <a href="formulario.html">Avaliação</a>
-        </nav>
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-    </div>
-</header>
-<main>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
 
-    <h1>Referências</h1>
+    <!-- CSS principal -->
+    <link rel="stylesheet" href="estilo/index.css">
+    <!-- CSS das páginas de conteúdo -->
+    <link rel="stylesheet" href="paginas/pagina-estilo/conteudo.css">
 
-    <p>
-        Nesta página estão reunidas as fontes de pesquisa,
-        documentações e materiais complementares utilizados
-        no desenvolvimento dos conteúdos educacionais do DevStart.
-    </p>
+    <!-- CSS específico dos recursos -->
+    <link rel="stylesheet" href="paginas/pagina-estilo/recursos.css">
 
-    <!-- REFERÊNCIAS HTML -->
+    <script src="scripts/index.js" defer></script>
+</head>
 
-    <section>
-        <h2>1. Documentação e materiais de HTML</h2>
+<body>
 
-        <ul>
-            <li>
-                <strong>MDN Web Docs.</strong>
-                Introdução ao HTML: Aprendendo desenvolvimento web.
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
 
-                Disponível em:
-                <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content
-                </a>
+            <a href="index.html" class="logo">
+                DevStart<span>&lt;/&gt;</span>
+            </a>
 
-                <p>
-                    Consultado para compreender os fundamentos
-                    do HTML e a estruturação de documentos.
-                </p>
-            </li>
+            <p>Aprender. Criar. Evoluir</p>
 
-            <li>
-                <strong>MDN Web Docs.</strong>
-                Iniciando com HTML.
+            <button id="menu-button"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
 
-                Disponível em:
-                <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content/Basic_HTML_syntax
-                </a>
+            <nav class="navigation">
+                <a href="index.html">Início</a>
+                <a href="aprenda.html">Aprenda</a>
+                <a href="referencias.html">Recursos</a>
+                <a href="formulario.html">Avaliação</a>
+            </nav>
 
-                <p>
-                    Consultado para estudar tags, elementos,
-                    atributos e estrutura básica de documentos HTML.
-                </p>
-            </li>
+        </div>
+    </header>
 
-            <li>
-                <strong>MDN Web Docs.</strong>
-                HTML básico.
+    <!-- Conteúdo principal -->
+    <main class="pagina-aula">
 
-                Disponível em:
-                <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Getting_started/Your_first_website/Creating_the_content
-                </a>
+        <!-- Introdução -->
+        <section id="introducao">
 
-                <p>
-                    Consultado para estudar textos, imagens,
-                    links e organização do conteúdo.
-                </p>
-            </li>
+            <h1>Recursos e Referências</h1>
 
-            <li>
-                <strong>MDN Web Docs.</strong>
-                Referência de elementos HTML.
+            <p>
+                Bem-vindo à página de recursos do DevStart!
+                Aqui você encontra as documentações, referências
+                técnicas e materiais utilizados como apoio na
+                elaboração dos conteúdos sobre desenvolvimento web.
+            </p>
 
-                Disponível em:
-                <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements
-                </a>
+            <p>
+                As fontes estão organizadas por tecnologia para
+                facilitar a consulta e permitir que você aprofunde
+                seus conhecimentos além das explicações apresentadas
+                nas aulas.
+            </p>
 
-                <p>
-                    Consultado para identificar as principais
-                    tags e suas funcionalidades.
-                </p>
-            </li>
+        </section>
 
-            <li>
-                <strong>W3C — World Wide Web Consortium.</strong>
-                Organização de padrões da Web.
+        <!-- Referências HTML -->
+        <section id="html">
 
-                Disponível em:
-                <a href="https://www.w3.org/"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    https://www.w3.org/
-                </a>
-            </li>
-        </ul>
+            <h2>HTML — Linguagem de Marcação</h2>
 
-    </section>
+            <p>
+                As referências abaixo ajudam a compreender a
+                estrutura das páginas web, os elementos HTML,
+                os atributos e a organização dos documentos.
+            </p>
 
-    <!-- VIDEOAULAS -->
+            <ul>
+                <li>
+                    <strong>Introdução ao HTML:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Structuring_content"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Estruturando conteúdo com HTML
+                    </a>
+                </li>
 
-    <section>
-        <h2>2. Videoaulas e materiais audiovisuais</h2>
+                <li>
+                    <strong>Elementos HTML:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML/Reference/Elements"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Referência de elementos HTML
+                    </a>
+                </li>
 
-        <ul>
-            <li>
-                <strong>IESDE.</strong>
-                HTML5 na prática: estrutura básica, tags e semântica.
+                <li>
+                    <strong>Estrutura de um documento:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/HTML"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — HTML
+                    </a>
+                </li>
 
-                Disponível em:
-                <a href="https://www.youtube.com/watch?v=6YVBTft4ASY"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Assistir no YouTube
-                </a>
+                <li>
+                    <strong>Formulários HTML:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Extensions/Forms"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Formulários na Web
+                    </a>
+                </li>
 
-                <p>
-                    Videoaula utilizada como material complementar
-                    sobre estrutura HTML5, tags, atributos
-                    e elementos semânticos.
-                </p>
-            </li>
+                <li>
+                    <strong>Padrão oficial HTML:</strong>
+                    <a href="https://html.spec.whatwg.org/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        WHATWG — HTML Living Standard
+                    </a>
+                </li>
+            </ul>
 
-            <li>
-                <strong>Curso em Vídeo — Gustavo Guanabara.</strong>
-                Curso de HTML5 e CSS3 — Módulo 1.
+        </section>
 
-                Disponível em:
-                <a href="https://www.youtube.com/watch?v=jgQjeqGRdgA"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Apresentação do curso no YouTube
-                </a>
+        <!-- Referências CSS -->
+        <section id="css">
 
-                <p>
-                    Material complementar para o aprendizado
-                    dos fundamentos de HTML5 e CSS3.
-                </p>
-            </li>
+            <h2>CSS — Estilização de Páginas</h2>
 
-            <li>
-                <strong>freeCodeCamp em Português.</strong>
-                Curso Introdutório ao HTML.
+            <p>
+                As documentações de CSS servem como referência
+                para os conceitos de estilização, seletores,
+                cores, fontes, organização dos elementos e
+                criação de layouts responsivos.
+            </p>
 
-                Disponível em:
-                <a href="https://www.youtube.com/watch?v=ijv8-PeLZ_o"
-                   target="_blank"
-                   rel="noopener noreferrer">
-                    Assistir no YouTube
-                </a>
+            <ul>
+                <li>
+                    <strong>Introdução ao CSS:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Styling_basics"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Fundamentos de CSS
+                    </a>
+                </li>
 
-                <p>
-                    Curso introdutório com exemplos práticos
-                    de criação e estruturação de páginas HTML.
-                </p>
-            </li>
-        </ul>
+                <li>
+                    <strong>Sintaxe e seletores:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_selectors"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Seletores CSS
+                    </a>
+                </li>
 
-    </section>
+                <li>
+                    <strong>Fontes e textos:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Text_styling"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Estilização de texto
+                    </a>
+                </li>
 
-    <!-- DATA DE CONSULTA -->
+                <li>
+                    <strong>Modelo de caixas:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_box_model/Introduction_to_the_CSS_box_model"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — CSS Box Model
+                    </a>
+                </li>
 
-    <section>
-        <h2>3. Data de consulta</h2>
+                <li>
+                    <strong>Flexbox:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_flexible_box_layout"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Layout Flexbox
+                    </a>
+                </li>
 
-        <p>
-            Materiais consultados em 04 de dezembro de 2026.
-        </p>
-    </section>
+                <li>
+                    <strong>CSS Grid:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS/CSS_grid_layout"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — CSS Grid Layout
+                    </a>
+                </li>
 
-</main>
- <footer>
-        <p>
-            © <span id="anoatual"></span> 🍀 Ricardo Leonel 🍀 São Paulo
-        </p>
-        <p id="ultimaModificacao"></p>
-</footer>
+                <li>
+                    <strong>Design responsivo:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/CSS_layout/Responsive_Design"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Design Responsivo
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Documentação CSS:</strong>
+                    <a href="https://www.w3.org/Style/CSS/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        W3C — Cascading Style Sheets
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Referências JavaScript -->
+        <section id="javascript">
+
+            <h2>JavaScript — Programação e Interatividade</h2>
+
+            <p>
+                As referências de JavaScript apresentam os
+                fundamentos da linguagem, estruturas de controle,
+                funções, arrays e manipulação dos elementos das
+                páginas por meio do DOM.
+            </p>
+
+            <ul>
+                <li>
+                    <strong>Introdução ao JavaScript:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Scripting/What_is_JavaScript"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — O que é JavaScript?
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Fundamentos da linguagem:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Guia JavaScript
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Variáveis e tipos de dados:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Grammar_and_types"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Gramática e tipos
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Condições e repetições:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Control_flow_and_error_handling"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Controle de fluxo
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Funções:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Functions"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Funções
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Arrays:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/JavaScript/Guide/Indexed_collections"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Coleções indexadas
+                    </a>
+                </li>
+
+                <li>
+                    <strong>DOM:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/API/Document_Object_Model/Introduction"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Introdução ao DOM
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Eventos:</strong>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/Events"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        MDN Web Docs — Referência de eventos
+                    </a>
+                </li>
+
+                <li>
+                    <strong>Especificação da linguagem:</strong>
+                    <a href="https://tc39.es/ecma262/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        ECMA International — ECMAScript
+                    </a>
+                </li>
+            </ul>
+
+        </section>
+
+        <!-- Direitos autorais -->
+        <section id="direitos-autorais">
+
+            <h2>Direitos Autorais e Créditos</h2>
+
+            <p>
+                O DevStart é um projeto educacional desenvolvido
+                com a finalidade de compartilhar conhecimentos
+                introdutórios sobre desenvolvimento web.
+            </p>
+
+            <p>
+                Os conteúdos são apresentados com finalidade
+                educativa e foram elaborados com base em estudos,
+                documentações técnicas e materiais de referência.
+            </p>
+
+            <p>
+                As marcas, documentações e materiais pertencem
+                aos seus respectivos autores e organizações.
+                A inclusão de links nesta página não significa
+                propriedade ou autoria sobre esses materiais.
+            </p>
+
+            <p>
+                Os direitos autorais e as condições de utilização
+                de cada material externo devem ser respeitados,
+                conforme as licenças e políticas de seus
+                respectivos responsáveis.
+            </p>
+
+        </section>
+
+        <!-- Conclusão -->
+        <section id="conclusao">
+
+            <h2>Continue Aprendendo!</h2>
+
+            <p>
+                O aprendizado em desenvolvimento web é um processo
+                contínuo. Explore as documentações, pratique os
+                exemplos e consulte as referências sempre que
+                precisar aprofundar seus conhecimentos.
+            </p>
+
+            <p>
+                No DevStart, cada etapa é uma oportunidade para
+                aprender, criar e evoluir.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- Rodapé -->
+    <footer>
+
+        <p>&copy; <span id="anoatual"></span> DevStart.</p>
+
+        <p>Projeto educacional desenvolvido por Ricardo Leonel.</p>
+
+        <p>Todos os direitos reservados aos respectivos autores dos materiais externos.</p>
+
+    </footer>
+
+</body>
+</html>

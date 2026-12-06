@@ -99,11 +99,6 @@
    EXEMPLOS DE CÓDIGO
    ========================================= */
 
-
-/* =========================================
-   EXEMPLOS DE CÓDIGO
-========================================= */
-
 .pagina-aula pre {
     display: block;
     width: 100%;
@@ -301,69 +296,295 @@
    RESPONSIVIDADE
    ========================================= */
 
-@media screen and (max-width: 600px) {
+
+/* =========================================
+   DEVSTART - RESPONSIVIDADE
+   ========================================= */
+
+/* Evita que elementos ultrapassem seus containers */
+
+.pagina-aula,
+.pagina-aula * {
+    box-sizing: border-box;
+}
+
+.pagina-aula {
+    width: 100%;
+    min-width: 0;
+}
+
+/* =========================================
+   TABLETS E TELAS MENORES
+   ========================================= */
+
+@media screen and (max-width: 768px) {
 
     .pagina-aula {
-        padding: 25px 14px 45px;
+        width: 100%;
+        max-width: 100%;
+        padding: 35px 20px 50px;
     }
 
     .pagina-aula section {
-        padding: 23px 19px;
-        margin-bottom: 20px;
-        border-radius: 10px;
+        width: 100%;
+        min-width: 0;
+        padding: 28px 25px;
+        margin-bottom: 22px;
     }
 
     .pagina-aula h1 {
-        font-size: 1.8rem;
+        font-size: 2rem;
     }
 
     .pagina-aula h2 {
-        font-size: 1.35rem;
+        font-size: 1.5rem;
     }
 
     .pagina-aula h3 {
-        font-size: 1.1rem;
+        font-size: 1.15rem;
     }
 
     .pagina-aula p,
     .pagina-aula li {
         font-size: 0.96rem;
+        line-height: 1.7;
     }
 
-    .pagina-aula pre {
-        padding: 16px;
-        font-size: 0.78rem;
+}
+
+/* =========================================
+   CELULARES
+   ========================================= */
+
+@media screen and (max-width: 600px) {
+
+    /* Área principal */
+
+    .pagina-aula {
+        width: 100%;
+        max-width: 100%;
+        padding: 22px 12px 40px;
+        margin: 0;
+        overflow: hidden;
     }
 
-    .pagina-aula fieldset {
-        padding: 15px;
+    /* Cards e seções */
+
+    .pagina-aula section {
+        width: 100%;
+        max-width: 100%;
+        min-width: 0;
+
+        padding: 22px 17px;
+        margin: 0 0 18px;
+
+        border-radius: 10px;
     }
 
-    .pagina-aula fieldset label {
+    /* Títulos */
+
+    .pagina-aula h1 {
+        font-size: 1.65rem;
+        line-height: 1.3;
+        margin-bottom: 20px;
+        padding-bottom: 14px;
+    }
+
+    .pagina-aula h2 {
+        font-size: 1.3rem;
+        line-height: 1.4;
+        margin-bottom: 18px;
+    }
+
+    .pagina-aula h3 {
+        font-size: 1.08rem;
+        line-height: 1.4;
+        margin-top: 22px;
+        margin-bottom: 12px;
+    }
+
+    /* Textos */
+
+    .pagina-aula p {
+        font-size: 0.94rem;
+        line-height: 1.7;
+        margin-bottom: 15px;
+
+        overflow-wrap: anywhere;
+    }
+
+    .pagina-aula strong {
+        overflow-wrap: anywhere;
+    }
+
+    /* Listas */
+
+    .pagina-aula ul,
+    .pagina-aula ol {
+        padding-left: 21px;
+        margin: 15px 0 20px;
+    }
+
+    .pagina-aula li {
+        font-size: 0.94rem;
+        line-height: 1.7;
+        margin-bottom: 10px;
+        padding-left: 2px;
+
+        overflow-wrap: anywhere;
+    }
+
+    .pagina-aula li p {
         font-size: 0.9rem;
-        padding: 11px;
     }
+
+    /* Exemplos de código */
 
     .pagina-aula pre {
         width: 100%;
         max-width: 100%;
-        padding: 14px;
-        margin: 18px 0;
+        min-width: 0;
 
-        font-size: 0.78rem;
+        padding: 14px;
+        margin: 17px 0;
+
+        font-size: 0.76rem;
         line-height: 1.7;
 
-        overflow-x: scroll;
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        white-space: pre;
     }
 
     .pagina-aula pre code {
+        display: block;
+        width: max-content;
+        min-width: 100%;
+        max-width: none;
+
         font-size: inherit;
-        min-width: max-content;
+        white-space: pre;
     }
 
-    .pagina-aula pre::-webkit-scrollbar {
-        height: 14px;
+    /* Vídeos */
+
+    .pagina-aula .video-container {
+        width: 100%;
+        max-width: 100%;
+        margin: 18px 0 25px;
+        border-radius: 9px;
     }
 
+    .pagina-aula .video-container iframe {
+        display: block;
+        width: 100%;
+        height: 100%;
+    }
+
+    /* Exercícios */
+
+    .pagina-aula fieldset {
+        width: 100%;
+        min-width: 0;
+
+        padding: 15px 12px;
+        margin: 18px 0;
+
+        border-radius: 8px;
+    }
+
+    .pagina-aula legend {
+        max-width: 100%;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        padding: 0 5px;
+
+        overflow-wrap: anywhere;
+    }
+
+    .pagina-aula fieldset label {
+        width: 100%;
+        min-width: 0;
+
+        display: flex;
+        align-items: flex-start;
+        gap: 9px;
+
+        padding: 11px 10px;
+        margin-top: 9px;
+
+        font-size: 0.88rem;
+        line-height: 1.5;
+    }
+
+    .pagina-aula fieldset input[type="radio"] {
+        width: 16px;
+        height: 16px;
+        margin-top: 2px;
+    }
+
+    /* Links */
+
+    .pagina-aula a {
+        overflow-wrap: anywhere;
+    }
+
+    /* Conclusão */
+
+    .pagina-aula #conclusao > a {
+        display: block;
+        width: 100%;
+        text-align: center;
+        padding: 13px 15px;
+    }
+
+}
+
+/* =========================================
+   CELULARES PEQUENOS
+   ========================================= */
+
+@media screen and (max-width: 380px) {
+
+    .pagina-aula {
+        padding: 18px 9px 35px;
+    }
+
+    .pagina-aula section {
+        padding: 19px 13px;
+        margin-bottom: 15px;
+    }
+
+    .pagina-aula h1 {
+        font-size: 1.5rem;
+    }
+
+    .pagina-aula h2 {
+        font-size: 1.2rem;
+    }
+
+    .pagina-aula h3 {
+        font-size: 1rem;
+    }
+
+    .pagina-aula p,
+    .pagina-aula li {
+        font-size: 0.9rem;
+    }
+
+    .pagina-aula pre {
+        padding: 11px;
+        font-size: 0.7rem;
+    }
+
+    .pagina-aula fieldset {
+        padding: 12px 9px;
+    }
+
+    .pagina-aula fieldset label {
+        font-size: 0.84rem;
+        padding: 10px 8px;
+    }
 
 }

@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Aprenda HTML do zero com o DevStart. Conheça a estrutura de documentos, tags, atributos, exemplos práticos e exercícios.">
+    <meta name="author" content="Ricardo Leonel">
+
+    <title>Aprenda CSS | DevStart</title>
+
+    <link rel="stylesheet" href="../estilo/index.css">
+    <link rel="stylesheet" href="../paginas/pagina-estilo/conteudo.css">
+
+    <script src="../scripts/index.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+
+            <a href="../index.html" class="logo">
+                DevStart<span>&lt;/&gt;</span>
+            </a>
+
+            <p>Aprender. Criar. Evoluir</p>
+
+            <button id="menu-button"
+                aria-label="Abrir menu"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <nav class="navigation">
+                <a href="../index.html">Início</a>
+                <a href="../aprenda.html">Aprenda</a>
+                <a href="../referencias.html">Recursos</a>
+                <a href="../formulario.html">Avaliação</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <main class="pagina-aula">
+
+        <!-- Introdução -->
+        <section class="introducao">
+            <h1>Aprenda CSS</h1>
+
+            <p>
+                Descubra como transformar páginas HTML em sites
+                bonitos, organizados e responsivos utilizando CSS.
+                Aprenda desde os primeiros conceitos até a criação
+                de layouts para diferentes dispositivos.
+            </p>
+        </section>
+
+        <!-- O que é CSS -->
+        <section id="o-que-e-css">
+            <h2>1. O que é CSS?</h2>
+
+            <p>
+                CSS (Cascading Style Sheets), conhecido como
+                Folhas de Estilo em Cascata, é uma linguagem
+                utilizada para definir a aparência de páginas web.
+            </p>
+
+            <p>
+                Enquanto o HTML organiza o conteúdo de uma página,
+                o CSS controla sua apresentação visual, permitindo
+                modificar cores, fontes, tamanhos, espaçamentos,
+                bordas e posicionamento dos elementos.
+            </p>
+
+            <p>
+                Imagine que o HTML seja a estrutura de uma casa
+                e o CSS seja a pintura, a decoração e a organização
+                dos ambientes.
+            </p>
+        </section>
+
+        <!-- Como funciona -->
+        <section id="como-funciona-css">
+            <h2>2. Como o CSS funciona?</h2>
+
+            <p>
+                O navegador lê o documento HTML e identifica os
+                elementos que precisam receber estilos. Em seguida,
+                interpreta as regras CSS e aplica as propriedades
+                correspondentes.
+            </p>
+
+            <p>
+                Para utilizar CSS, precisamos conectar as regras
+                de estilo aos elementos HTML.
+            </p>
+
+            <h3>Existem três maneiras de adicionar CSS:</h3>
+
+            <h4>CSS Inline</h4>
+
+            <p>
+                O estilo é escrito diretamente dentro do elemento
+                HTML utilizando o atributo style.
+            </p>
+
+            <pre><code>
+                &lt;p style="color: blue;"&gt;
+                Aprendendo CSS!
+                &lt;/p&gt;
+            </code></pre>
+
+            <h4>CSS Interno</h4>
+
+            <p>
+                As regras são escritas dentro da tag style,
+                geralmente localizada no head do documento HTML.
+            </p>
+
+            <pre><code>
+                &lt;style&gt;
+                p {
+                    color: blue;
+                }
+                &lt;/style&gt;
+            </code></pre>
+
+            <h4>CSS Externo</h4>
+
+            <p>
+                As regras são armazenadas em um arquivo separado,
+                com extensão .css, conectado ao HTML por meio
+                da tag link.
+            </p>
+
+            <pre><code>
+                &lt;link rel="stylesheet" href="estilos.css"&gt;
+            </code></pre>
+
+            <p>
+                O CSS externo é geralmente a melhor opção para
+                organizar projetos, facilitar a manutenção e
+                compartilhar estilos entre várias páginas.
+            </p>
+        </section>
+
+        <!-- Sintaxe -->
+        <section id="sintaxe-css">
+            <h2>3. Sintaxe básica do CSS</h2>
+
+            <p>
+                Uma regra CSS é formada por um seletor e um
+                conjunto de declarações.
+            </p>
+
+            <pre><code>
+                h1 {
+                color: blue;
+                font-size: 32px;
+                text-align: center;
+                }
+            </code></pre>
+
+            <p><strong>Entenda cada parte:</strong></p>
+
+            <ul>
+                <li><strong>h1:</strong> seletor que identifica o elemento HTML.</li>
+                <li><strong>color:</strong> propriedade que define a cor do texto.</li>
+                <li><strong>blue:</strong> valor escolhido para a propriedade.</li>
+                <li><strong>font-size:</strong> propriedade que define o tamanho da fonte.</li>
+                <li><strong>text-align:</strong> propriedade que define o alinhamento do texto.</li>
+            </ul>
+
+            <p>
+                As chaves delimitam o bloco de declarações,
+                os dois-pontos separam propriedade e valor
+                e o ponto e vírgula finaliza cada declaração.
+            </p>
+        </section>
+
+        <!-- Seletores -->
+        <section id="seletores-css">
+            <h2>4. Conhecendo os seletores CSS</h2>
+
+            <p>
+                Os seletores indicam quais elementos HTML
+                receberão as regras de estilo.
+            </p>
+
+            <h3>Seletor de elemento</h3>
+
+            <pre><code>
+                p {
+                color: gray;
+                }
+            </code></pre>
+
+            <p>
+                Aplica a cor cinza a todos os parágrafos.
+            </p>
+
+            <h3>Seletor de classe</h3>
+
+            <pre><code>
+                .destaque {
+                background-color: yellow;
+                }
+            </code></pre>
+
+            <p>
+                Aplica um fundo amarelo aos elementos que
+                possuem class="destaque".
+            </p>
+
+            <h3>Seletor de ID</h3>
+
+            <pre><code>
+                #titulo-principal {
+                color: darkblue;
+                }
+            </code></pre>
+
+            <p>
+                Seleciona o elemento que possui
+                id="titulo-principal".
+            </p>
+        </section>
+
+        <!-- Estilização -->
+        <section id="estilizacao-css">
+            <h2>5. Estilizando elementos com CSS</h2>
+
+            <p>
+                Com CSS podemos modificar diferentes características
+                dos elementos HTML.
+            </p>
+
+            <h3>Cores e fundos</h3>
+
+            <pre><code>
+                body {
+                background-color: #f3f6f8;
+                }
+
+                h1 {
+                color: #024674;
+                }
+            </code></pre>
+
+            <h3>Fontes e textos</h3>
+
+            <pre><code>
+                p {
+                font-family: Arial, sans-serif;
+                font-size: 18px;
+                line-height: 1.6;
+                text-align: justify;
+                }
+            </code></pre>
+
+            <h3>Bordas e arredondamentos</h3>
+
+            <pre><code>
+                .card {
+                border: 2px solid #024674;
+                border-radius: 10px;
+                }
+            </code></pre>
+        </section>
+
+        <!-- Modelo de caixas -->
+        <section id="box-model">
+            <h2>6. Entendendo o modelo de caixas</h2>
+
+            <p>
+                No CSS, cada elemento pode ser entendido como
+                uma caixa. O modelo de caixas, conhecido como
+                Box Model, é utilizado para controlar o espaço
+                ocupado pelos elementos na página.
+            </p>
+
+            <ul>
+                <li><strong>Content:</strong> conteúdo do elemento.</li>
+                <li><strong>Padding:</strong> espaço interno entre o conteúdo e a borda.</li>
+                <li><strong>Border:</strong> borda ao redor do elemento.</li>
+                <li><strong>Margin:</strong> espaço externo entre os elementos.</li>
+            </ul>
+
+            <pre><code>
+                .card {
+                width: 300px;
+                padding: 20px;
+                border: 2px solid #024674;
+                margin: 15px;
+                }
+            </code></pre>
+
+            <p>
+                Essas propriedades ajudam a controlar o tamanho,
+                o espaçamento e a organização dos elementos.
+            </p>
+        </section>
+
+        <!-- Layout -->
+        <section id="layout-css">
+            <h2>7. Organizando elementos na página</h2>
+
+            <p>
+                O CSS oferece ferramentas para organizar os
+                elementos de uma página de diferentes maneiras.
+            </p>
+
+            <h3>Flexbox</h3>
+
+            <p>
+                Utilizado para organizar elementos em linhas
+                ou colunas, facilitando o alinhamento e a
+                distribuição dos espaços.
+            </p>
+
+            <pre><code>
+                .container {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                gap: 20px;
+                }
+            </code></pre>
+
+            <h3>CSS Grid</h3>
+
+            <p>
+                Permite criar layouts organizados em linhas
+                e colunas, sendo muito útil para estruturar
+                páginas e conjuntos de cards.
+            </p>
+
+            <pre><code>
+                .container {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 20px;
+                }
+            </code></pre>
+        </section>
+
+        <!-- Responsividade -->
+        <section id="responsividade-css">
+            <h2>8. O que é CSS responsivo?</h2>
+
+            <p>
+                O design responsivo permite que um site se adapte
+                a diferentes tamanhos de tela, como computadores,
+                tablets e celulares.
+            </p>
+
+            <p>
+                Para isso, utilizamos recursos como Media Queries,
+                que permitem aplicar estilos dependendo das
+                características da tela.
+            </p>
+
+            <pre><code>
+                .container {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                }
+
+                @media (max-width: 600px) {
+                .container {
+                    grid-template-columns: 1fr;
+                }
+                }
+            </code></pre>
+
+            <p>
+                Nesse exemplo, os elementos ficam em duas colunas
+                em telas maiores e passam para uma coluna quando
+                a tela possui até 600 pixels de largura.
+            </p>
+        </section>
+
+        <!-- Exemplo prático -->
+        <section id="exemplo-pratico">
+            <h2>9. Exemplo prático: criando um card</h2>
+
+            <p>
+                Agora vamos reunir alguns conceitos para criar
+                um card simples utilizando HTML e CSS.
+            </p>
+
+            <h3>HTML</h3>
+
+            <pre><code>
+                &lt;div class="card"&gt;
+                &lt;h2&gt;Aprenda CSS&lt;/h2&gt;
+
+                &lt;p&gt;
+                    Transforme suas páginas com estilos,
+                    cores e layouts.
+                &lt;/p&gt;
+
+                &lt;a href="#"&gt;Saiba mais&lt;/a&gt;
+                &lt;/div&gt;
+            </code></pre>
+
+            <h3>CSS</h3>
+
+            <pre><code>
+                .card {
+                max-width: 300px;
+                padding: 20px;
+                background-color: #ffffff;
+                border: 1px solid #dddddd;
+                border-radius: 12px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+                }
+
+                .card h2 {
+                color: #024674;
+                }
+
+                .card p {
+                color: #444444;
+                line-height: 1.5;
+                }
+
+                .card a {
+                color: #024674;
+                font-weight: bold;
+                text-decoration: none;
+                }
+            </code></pre>
+        </section>
+
+        <!-- Vídeos -->
+        <section id="videoaulas">
+            <h2>10. Aprenda também com videoaulas</h2>
+
+            <p>
+                Assista a aulas gratuitas para acompanhar
+                a explicação e visualizar a criação de
+                páginas utilizando HTML e CSS.
+            </p>
+
+            <div class="video-container">
+                <h3>Curso completo de HTML e CSS</h3>
+
+                <iframe
+                    src="https://www.youtube-nocookie.com/embed/J2TMoVYQzwI"
+                    title="Curso completo de HTML e CSS para iniciantes"
+                    loading="lazy"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <p>
+                Curso gratuito do canal Otávio Miranda,
+                com exemplos práticos e construção de
+                uma página responsiva.
+            </p>
+        </section>
+
+        <!-- Exercícios -->
+        <section id="exercicios">
+            <h2>11. Exercícios para praticar</h2>
+
+            <p>
+                Agora é sua vez! Utilize os conhecimentos
+                apresentados para resolver os desafios.
+            </p>
+
+            <h3>Exercício 1 – Personalizando textos</h3>
+
+            <p>
+                Crie um título h1 e um parágrafo. Utilize CSS
+                para deixar o título azul, centralizado e com
+                tamanho de 30 pixels. Altere também a cor
+                do parágrafo.
+            </p>
+
+            <h3>Exercício 2 – Criando um card</h3>
+
+            <p>
+                Crie um card contendo um título, uma descrição
+                e um link. Utilize padding, margin, border
+                e border-radius para personalizar o elemento.
+            </p>
+
+            <h3>Exercício 3 – Organizando elementos</h3>
+
+            <p>
+                Crie três cards dentro de um container e utilize
+                Flexbox para organizá-los lado a lado.
+            </p>
+
+            <h3>Exercício 4 – Site responsivo</h3>
+
+            <p>
+                Utilize uma Media Query para fazer os três cards
+                aparecerem em uma única coluna quando a tela
+                possuir até 600 pixels de largura.
+            </p>
+
+            <p>
+                <strong>Desafio extra:</strong> crie uma página
+                pessoal utilizando HTML e CSS, com cabeçalho,
+                menu, conteúdo principal e rodapé.
+            </p>
+        </section>
+
+        <!-- Materiais complementares -->
+        <section id="conclusao">
+            <h2>12. Continue aprendendo</h2>
+
+            <p>
+                Explore os materiais abaixo para aprofundar
+                seus conhecimentos e aprender novos recursos
+                do CSS.
+            </p>
+
+            <ul>
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Learn_web_development/Core/Styling_basics"
+                        target="_blank" rel="noopener noreferrer">
+                        MDN – Primeiros passos com CSS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.w3schools.com/css/"
+                        target="_blank" rel="noopener noreferrer">
+                        W3Schools – Tutorial de CSS
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.freecodecamp.org/portuguese/"
+                        target="_blank" rel="noopener noreferrer">
+                        freeCodeCamp – Aprenda programação gratuitamente
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://developer.mozilla.org/pt-BR/docs/Web/CSS"
+                        target="_blank" rel="noopener noreferrer">
+                        MDN – Referência completa de CSS
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>
+            © <span id="anoatual"></span> 🍀 Ricardo Leonel 🍀 São Paulo
+        </p>
+
+        <p id="ultimaModificacao"></p>
+
+        <p>
+            <a href="../referencias.html">Referências</a>
+        </p>
+
+    </footer>
+</body>
+</html>
+
