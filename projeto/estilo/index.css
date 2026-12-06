@@ -184,6 +184,16 @@ footer p {
     margin: 5px;
 }
 
+footer a {
+    color: var(--cor-branca);
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+footer a:hover {
+    color: #F5B942;
+}
+
 /* Responsividade - Hero */
 
 @media screen and (max-width: 768px) {
