@@ -13,15 +13,15 @@
         <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
 
         <link rel="stylesheet" href="estilos/formulario-produto.css">
-        <link rel="stylesheet" href="estilos/formulario-produto-tela-grande.css">
         <link rel="stylesheet" href="estilos/formulario-produto-tela-pequeno.css">
+        <link rel="stylesheet" href="estilos/formulario-produto-tela-grande.css">
         <script src="scripts/formulario-produto.js" defer></script>
     </head>
 
     <body>
         <header>
             <div class="container">
-                <a href="index.html" class="logo">DevStart<span>&lt;/&gt;</span></a>
+                <a href="formulario-produto.html" class="logo">DevStart<span>&lt;/&gt;</span></a>
                 <p>Aprender. Criar. Evoluir</p>
 
                 <button id="menu-button" aria-label="Abrir menu"
@@ -33,7 +33,7 @@
                     <a href="#">Início</a>
                     <a href="#">Aprenda</a>
                     <a href="#">Recursos</a>
-                    <a href="#">Avaliação</a>
+                    <a href="avaliacao-produto.html">Avaliação</a>
                 </nav>
             </div>
         </header>
@@ -41,7 +41,7 @@
         <main>
             <form action="avaliacao-produto.html" method="get">
 
-                <label for="curso">Produto*</label>
+                <label for="produto"></label>
                 <select id="produto" name="produto" required>
                     <option value="" disabled selected>Selecione um Produto...</option>
                 </select>
@@ -81,54 +81,74 @@
                     </div>
                 </fieldset>
 
-                <label for="data">Data de conclusão do curso*</label>
+                <label for="data">Data de compra do produto*</label>
                 <input type="date" id="data" name="data" required>
 
+                            
                 <fieldset>
-                    <legend>Conteúdos mais úteis</legend>
+                    <legend>O que você mais gostou no produto?</legend>
+
                     <p class="orientacao">
-                        Selecione os conteúdos que mais ajudaram
-                        no seu aprendizado.
+                        Selecione as características que mais agradaram você.
                     </p>
 
                     <div class="opcao">
-                        <input type="checkbox" id="aulas"
-                            name="conteudos" value="Aulas">
-                        <label for="aulas">Aulas explicativas</label>
+                        <input type="checkbox" id="qualidade"
+                            name="caracteristicas" value="Qualidade de impressão">
+                        <label for="qualidade">Qualidade de impressão</label>
                     </div>
 
                     <div class="opcao">
-                        <input type="checkbox" id="exercicios"
-                            name="conteudos" value="Exercícios">
-                        <label for="exercicios">Exercícios práticos</label>
+                        <input type="checkbox" id="papel"
+                            name="caracteristicas" value="Qualidade do papel">
+                        <label for="papel">Qualidade do papel</label>
                     </div>
 
                     <div class="opcao">
-                        <input type="checkbox" id="exemplos"
-                            name="conteudos" value="Exemplos">
-                        <label for="exemplos">Exemplos de código</label>
+                        <input type="checkbox" id="cores"
+                            name="caracteristicas" value="Cores e acabamento">
+                        <label for="cores">Cores e acabamento</label>
                     </div>
 
                     <div class="opcao">
-                        <input type="checkbox" id="projetos"
-                            name="conteudos" value="Projetos">
-                        <label for="projetos">Projetos práticos</label>
+                        <input type="checkbox" id="design"
+                            name="caracteristicas" value="Design e personalização">
+                        <label for="design">Design e personalização</label>
+                    </div>
+
+                    <div class="opcao">
+                        <input type="checkbox" id="entrega"
+                            name="caracteristicas" value="Prazo de entrega">
+                        <label for="entrega">Prazo de entrega</label>
+                    </div>
+
+                    <div class="opcao">
+                        <input type="checkbox" id="atendimento"
+                            name="caracteristicas" value="Atendimento">
+                        <label for="atendimento">Atendimento</label>
+                    </div>
+
+                    <div class="opcao">
+                        <input type="checkbox" id="preco"
+                            name="caracteristicas" value="Custo-benefício">
+                        <label for="preco">Custo-benefício</label>
                     </div>
                 </fieldset>
 
+
                 <label for="comentario">
-                    Comentários sobre o curso <span>(opcional)</span>
+                    Comentários sobre o produto <span>(opcional)</span>
                 </label>
                 <textarea id="comentario" name="comentario" rows="5"
                     placeholder="Conte sua experiência com o curso..."></textarea>
 
                 <label for="usuario">
-                    Nome do aluno <span>(opcional)</span>
+                    Nome<span>(opcional)</span>
                 </label>
                 <input type="text" id="usuario" name="usuario"
                     placeholder="Digite seu nome">
 
-                <input type="submit" value="Enviar Avaliação do Curso">
+                <input type="submit" value="Enviar Avaliação do Produto">
 
             </form>
         </main>

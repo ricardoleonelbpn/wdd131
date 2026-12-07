@@ -19,13 +19,64 @@ body {
     line-height: 1.5;
 }
 
+/* Cabeçalho */
+
 header {
     background-color: var(--cor-escura);
     color: var(--cor-branca);
-    text-align: center;
-    padding: 20px;
+    padding: 18px 5%;
 }
 
+header .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-size: 1.8rem;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #55B8E8;
+}
+
+header .container > p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.navigation a {
+    color: var(--cor-branca);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #55B8E8;
+}
+
+#menu-button {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--cor-branca);
+    font-size: 1.8rem;
+    cursor: pointer;
+}
 main h1 {
     margin: 0;
     font-size: 1.5rem;

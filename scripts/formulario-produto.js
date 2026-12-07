@@ -1,41 +1,56 @@
-const cursos = [
-    {
-        id: "html",
-        nome: "HTML",
-        classificacaomedia: 0
-    },
-    {
-        id: "css",
-        nome: "CSS",
-        classificacaomedia: 0
-    },
-    {
-        id: "javascript",
-        nome: "JavaScript",
-        classificacaomedia: 0
-    }
+
+// Lista de produtos da gráfica
+const produtos = [
+    { id: "cartao-visita", nome: "Cartão de visita" },
+    { id: "papel-timbrado", nome: "Papel timbrado" },
+    { id: "panfleto", nome: "Panfleto" },
+    { id: "flyer", nome: "Flyer" },
+    { id: "cartaz", nome: "Cartaz" },
+    { id: "folder", nome: "Folder" },
+    { id: "bloco-anotacoes", nome: "Bloco de anotações" },
+    { id: "convite", nome: "Convite personalizado" },
+    { id: "adesivo", nome: "Adesivo personalizado" },
+    { id: "etiqueta", nome: "Etiqueta" },
+    { id: "calendario", nome: "Calendário personalizado" },
+    { id: "banner", nome: "Banner impresso" }
 ];
 
-// Seleciona o campo de cursos
-const campoCurso = document.querySelector("#curso");
+// Seleciona o campo de produtos
+const campoProduto = document.querySelector("#produto");
 
 // Cria as opções dinamicamente
-cursos.forEach((curso) => {
+produtos.forEach((produto) => {
     const opcao = document.createElement("option");
 
-    opcao.value = curso.id;
-    opcao.textContent = curso.nome;
+    opcao.value = produto.id;
+    opcao.textContent = produto.nome;
 
-    campoCurso.appendChild(opcao);
+    campoProduto.appendChild(opcao);
 });
 
-// Exibir o ano atual
-const anoAtual = new Date().getFullYear();
+// Menu de navegação
 
-document.getElementById("anoatual").textContent = anoAtual;
+const menuButton = document.querySelector("#menu-button");
+const navigation = document.querySelector(".navigation");
 
-// Exibir a última modificação do documento
-const ultimaModificacao = document.lastModified;
+menuButton.addEventListener("click", () => {
 
-document.getElementById("ultimaModificacao").textContent =
-    `Última modificação: ${ultimaModificacao}`;
+    navigation.classList.toggle("active");
+
+    const menuAberto = navigation.classList.contains("active");
+
+    menuButton.setAttribute("aria-expanded", menuAberto);
+
+    menuButton.setAttribute(
+        "aria-label",
+        menuAberto ? "Fechar menu" : "Abrir menu"
+    );
+});
+
+// Ano atual
+document.querySelector("#anoatual").textContent =
+    new Date().getFullYear();
+
+// Última modificação
+document.querySelector("#ultimaModificacao").textContent =
+    `Última modificação: ${document.lastModified}`;
